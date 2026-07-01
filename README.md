@@ -82,3 +82,5 @@ This project replaces hard deletes with soft deletes using the `deleted_at` colu
 ## Live Deployment
 
 (Add your Render/Railway URL here.)
+
+Last updated for assignment submission.
